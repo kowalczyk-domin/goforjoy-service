@@ -1,0 +1,229 @@
+#cooperation {
+  padding: 80px 5%;
+  background: var(--blue-gray);
+}
+
+#cooperation h2 {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+/* GŁÓWNY WRAPPER */
+.coop-wrapper {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* BOXY TEKSTOWE */
+.coop-box {
+  line-height: 1.6;
+  font-size: 18px;
+  font-family: "Lora", serif;
+  text-align: center;
+}
+
+/* ZDJĘCIE */
+.coop-image img {
+  width: 100%;
+  max-width: 550px;
+  margin: 0 auto;
+  display: block;
+  border-radius: 25px;
+  box-shadow: var(--shadow-soft);
+  margin-bottom: 50px;
+}
+
+.dropdown-toggle {
+  border: none !important;
+  background: var(--light-rose);
+
+  border-radius: 18px;
+  padding: 18px 24px;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--deep-purple);
+
+  display: flex;
+  justify-content: center; /* 🔥 WYŚRODKOWANIE TEKSTU + STRZAŁKI */
+  align-items: center;
+  gap: 12px; /* 🔥 ODSTĘP MIĘDZY TEKSTEM A STRZAŁKĄ */
+
+  cursor: pointer;
+  transition: 1.25s ease;
+
+  width: fit-content; /* 🔥 przycisk ma się dopasować do treści */
+  margin: 0 auto; /* 🔥 WYŚRODKOWANIE PRZYCISKU */
+  box-shadow: var(--shadow-soft);
+}
+
+.dropdown-toggle .arrow {
+  transition: transform 0.3s ease;
+}
+
+.dropdown-toggle.active .arrow {
+  transform: rotate(180deg);
+}
+
+/* DROPDOWN — CONTENT */
+.dropdown-content {
+  margin-top: 30px;
+  max-height: 0;
+  overflow: hidden;
+  padding: 0 15px;
+  transition: max-height 0.55s ease, opacity 0.5s ease;
+  /* transition: transform 0.15s ease, box-shadow 0.15s ease; */
+  opacity: 0;
+}
+
+.dropdown-toggle:active {
+  transform: scale(0.5); /* wciśnięcie */
+  box-shadow: var(--shadow-soft);
+}
+
+.dropdown-content.open {
+  max-height: 9999px !important;
+  opacity: 1;
+  /* margin-bottom: 20px; */
+  padding-bottom: 20px;
+  overflow: visible !important;
+  margin-top: 40px;
+}
+
+/* KARTA */
+.category-card {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: var(--shadow-soft);
+  margin-top: 40px;
+  margin-bottom: 40px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* GÓRNY WIERSZ: treść + zdjęcie */
+.card-inner {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 25px;
+  align-items: flex-start;
+  z-index: 1;
+}
+
+.card-text h3 {
+  margin: 0 0 10px;
+  color: var(--deep-purple);
+  font-size: 22px;
+}
+
+.card-text p {
+  margin: 0;
+  line-height: 1.6;
+  font-size: 17px;
+}
+
+/* ZDJĘCIE */
+.card-image img {
+  width: 170px;
+  height: auto;
+  border-radius: 14px;
+  object-fit: cover;
+  box-shadow: var(--shadow-soft);
+}
+
+/* NAWIGACJA KARUZELI */
+.card-nav {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 25px;
+  position: relative;
+
+  z-index: 999;
+}
+
+.nav-btn-prev,
+.nav-btn-next {
+  width: auto;
+  height: auto;
+  border-radius: 12px;
+
+  padding: 12px 18px;
+  font-size: 18px;
+  background: var(--light-rose);
+}
+
+.nav-btn-prev:active,
+.nav-btn-next:active {
+  transform: scale(0.9); /* wciśnięcie */
+  box-shadow: var(--shadow-soft);
+  background: #fff0f4;
+}
+
+/* RESPONSYWNOŚĆ – mobile: wszystko jedna pod drugą */
+
+.card-inner {
+  grid-template-columns: 1fr;
+  text-align: center;
+}
+
+.card-image img {
+  width: 100%;
+  max-width: 300px;
+  margin: 0 auto;
+}
+
+.category-card {
+  transition: opacity 0.35s ease;
+  opacity: 1;
+}
+
+.category-card.fade-out {
+  opacity: 0;
+}
+
+.reason {
+  display: flex;
+  align-items: center; /* 🔥 pionowe wycentrowanie ikony z tekstem */
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.reason-icon {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.reason p {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.ending {
+  margin-top: 20px;
+}
+
+.fade-out {
+  opacity: 0;
+  transition: opacity 0.4s ease-in-out;
+}
+
+.fade-in {
+  opacity: 1;
+  transition: opacity 0.4s ease-in-out;
+}
+
+.card-image img {
+  width: 100%;
+  height: auto;
+  max-width: 600px; /* obraz nigdy nie urośnie ponad 600px */
+  object-fit: contain; /* zachowuje proporcje */
+  display: block;
+  margin: 0 auto; /* wycentrowanie */
+}

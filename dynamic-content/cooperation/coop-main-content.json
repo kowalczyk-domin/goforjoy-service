@@ -1,0 +1,33 @@
+{
+  "intro": "Nasze poduszeczki obciążeniowe na oczy powstają z myślą o miejscach, w których troska o dobrostan jest codziennością. Jeśli prowadzisz przestrzeń, w której ludzie szukają spokoju, regeneracji lub chwili tylko dla siebie – z przyjemnością zapraszamy Cię do współpracy.",
+  "mainImage": "coop-main.png",
+
+  "reasons": [
+    {
+      "icon": "pointer.png",
+      "strong": "Wysoka jakość i ręczne wykonanie",
+      "text": "każdy produkt tworzymy z dbałością o detal i naturalne materiały."
+    },
+    {
+      "icon": "pointer.png",
+      "strong": "Możliwość personalizacji",
+      "text": "kolory, zapachy, gramatura – dopasujemy produkty do charakteru Twojej marki."
+    },
+    {
+      "icon": "pointer.png",
+      "strong": "Atrakcyjne warunki partnerstwa",
+      "text": "rabaty, pakiety startowe, szybka realizacja zamówień."
+    },
+    {
+      "icon": "pointer.png",
+      "strong": "Doświadczenie w tworzeniu atmosfery relaksu",
+      "text": "materiały edukacyjne, opisy i sposoby wykorzystania."
+    }
+  ],
+
+  "contact": {
+    "title": "Zapraszamy do kontaktu",
+    "text": "Jeśli czujesz, że nasze produkty mogą uzupełnić ofertę Twojego miejsca – z ogromną radością porozmawiamy o możliwościach współpracy. Razem możemy tworzyć przestrzenie, w których odpoczynek staje się doświadczeniem pełnym czułości i harmonii.",
+    "ending": "Go For Joy – twórzmy relaks, który zostaje z człowiekiem na dłużej."
+  }
+}

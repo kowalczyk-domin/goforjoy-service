@@ -1,0 +1,60 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Lora", serif;
+}
+
+body {
+  font-family: var(--font-main);
+  color: var(--text-dark);
+  background: #ffffff;
+  line-height: 1.5;
+  overflow-x: hidden;
+  background: var(--blue-gray);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+h2 {
+  font-family: "Lora", serif;
+  color: var(--deep-purple);
+}
+
+h2 {
+  position: relative;
+  text-align: center;
+  font-size: 30px !important;
+  font-weight: 700;
+  margin-bottom: 50px !important;
+}
+
+h2::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -12px;
+  transform: translateX(-50%);
+  width: 80%; /* długość linii */
+  height: 4px; /* grubość */
+  background: #aa8593; /* kolor GFJ */
+  border-radius: 2px;
+}
+
+@media (min-width: 1024px) {
+  h2 {
+    font-size: 50px !important;
+  }
+  h2::after {
+    width: 40%;
+  }
+
+  p {
+    font-size: 22px !important; /* było 18px */
+    max-width: 1200px;
+    line-height: 1.5;
+  }
+}

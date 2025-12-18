@@ -1,0 +1,89 @@
+#hero {
+  background: var(--blue-gray);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 5%;
+  padding-top: 0 !important;
+  margin-top: 0 !important;
+  scroll-margin-top: 90px; /* odsunięcie pod sticky navbar */
+}
+
+.hero-content {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ZDJĘCIE 1 */
+.hero-img-1 {
+  width: 250px !important;
+  margin-bottom: 25px;
+  margin-bottom: 10px !important;
+  border-radius: 15px; /* opcjonalnie */
+  width: 700px !important;
+  height: auto;
+}
+
+/* ZDJĘCIE 2 - NOWE */
+.hero-img-2 {
+  max-width: none;
+  width: 400px !important; /* dostosuj */
+  margin-bottom: 40px !important;
+  border-radius: 15px; /* opcjonalnie */
+
+  position: relative;
+  z-index: 2;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  font-weight: 700;
+  color: var(--deep-purple);
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  font-size: 18px;
+  color: var(--text-medium);
+  max-width: 600px;
+}
+
+/* KONTAINER JAKO RELATIVE = umożliwia pozycjonowanie shape */
+.hero-content {
+  position: relative;
+}
+
+/* PODKŁADKA */
+.hero-shape {
+  box-shadow: var(--shadow-soft);
+  position: absolute;
+  bottom: 0; /* ustawia na dole kontenera */
+  left: 50%;
+  transform: translateX(-50%);
+
+  width: 110%; /* szerokość podkładki */
+  height: 20%; /* 🔥 około 1/3 wysokości zdjęcia */
+  background: #aa8593; /* kolor z makiety, dopasujemy */
+  border-radius: 14px;
+  z-index: 1; /* pod zdjęciem */
+  margin-bottom: 40px !important;
+}
+@media (min-width: 1024px) {
+  /* ZDJĘCIE 1 */
+  .hero-img-1 {
+    width: 550px !important; /* było 250–700 → teraz stałe premium */
+  }
+
+  /* ZDJĘCIE 2 */
+  .hero-img-2 {
+    width: 830px !important;
+  }
+  #hero p {
+    font-size: 22px !important; /* było 18px */
+    max-width: 1200px;
+    line-height: 1.5;
+    text-align: center;
+  }
+}

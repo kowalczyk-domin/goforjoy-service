@@ -1,0 +1,7 @@
+.fullscreen {
+  min-height: 90vh;
+  padding: 60px 5%;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}

@@ -1,0 +1,129 @@
+#mobile-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(71, 52, 106, 0.15); /* pastelowy fiolet */
+  backdrop-filter: blur(15px);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.35s ease;
+  z-index: 99998;
+}
+
+#mobile-overlay.active {
+  opacity: 1;
+  pointer-events: all;
+}
+
+#mobile-menu {
+  position: fixed;
+  top: 0;
+  right: -320px; /* ukryty panel */
+  width: 320px;
+  height: 100vh;
+
+  background: transparent !important;
+  backdrop-filter: none !important;
+  box-shadow: none !important;
+
+  border-radius: 55px 0 0 55px; /* mocne zaokrąglenie */
+  box-shadow: -10px 0 30px rgba(0, 0, 0, 0.15);
+
+  padding: 80px 40px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+
+  z-index: 99999;
+  transition: right 0.35s ease;
+}
+
+#mobile-menu.active {
+  right: 0; /* panel wjeżdża */
+}
+
+#mobile-menu ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 15px; /* dużo przestrzeni jak w aplikacji */
+}
+
+#mobile-menu ul li {
+  background: var(--light-rose); /* pastelowy róż GFJ */
+  backdrop-filter: blur(4px); /* delikatny blur */
+  border: 4px solid #aa8593;
+
+  padding: 14px 20px;
+  border-radius: 18px;
+
+  transition: 0.25s ease;
+}
+
+#mobile-menu ul li:hover {
+  background: rgba(255, 255, 255, 0.45);
+  transform: translateX(6px);
+}
+
+#mobile-menu a {
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--deep-purple);
+  display: block;
+}
+
+#mobile-menu ul li {
+  opacity: 0;
+  transform: translateX(30px);
+  transition: all 0.45s ease;
+}
+
+#mobile-menu.active ul li {
+  opacity: 1;
+  transform: translateX(0);
+  transform: scale(0.8);
+}
+
+#mobile-menu.active ul li:nth-child(1) {
+  transition-delay: 0.05s;
+}
+#mobile-menu.active ul li:nth-child(2) {
+  transition-delay: 0.12s;
+}
+#mobile-menu.active ul li:nth-child(3) {
+  transition-delay: 0.19s;
+}
+#mobile-menu.active ul li:nth-child(4) {
+  transition-delay: 0.26s;
+}
+#mobile-menu.active ul li:nth-child(5) {
+  transition-delay: 0.33s;
+}
+#mobile-menu.active ul li:nth-child(6) {
+  transition-delay: 0.45s;
+}
+#mobile-menu.active ul li:nth-child(7) {
+  transition-delay: 0.55s;
+}
+
+#mobile-menu a.active {
+  background: none !important;
+}
+
+#mobile-menu ul li a {
+  display: flex;
+  align-items: center;
+  gap: 5px; /* odstęp między ikoną a tekstem */
+}
+
+.menu-icon {
+  width: 30px;
+  height: 30px;
+  margin-right: 2px;
+  /* opacity: 0.8; */
+  /* filter: drop-shadow(0 0 1px currentColor); */
+  font-size: 50px;
+  color: var(--deep-purple);
+  flex-shrink: 0; /* zapobiega ściskaniu ikony */
+}

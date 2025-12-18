@@ -1,0 +1,162 @@
+#recommended {
+  padding: 80px 5%;
+  background: var(--blue-gray);
+}
+
+#recommended h2 {
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.recommended-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+.recommended-item {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.row-top {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* lewa i prawa równe */
+  gap: 15px;
+  align-items: center;
+}
+
+.left-content h3,
+.right-content h3 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.left-content,
+.right-content {
+  background: var(--light-rose); /* pastelowy róż GFJ */
+  backdrop-filter: blur(4px); /* delikatny blur */
+  border: 4px solid #aa8593;
+  padding: 14px 15px;
+  border-radius: 18px;
+}
+
+.left-content p,
+.right-content p {
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.left-image img,
+.right-image img {
+  width: 100%;
+  max-width: 300px;
+  border-radius: 14px;
+  display: block;
+  z-index: 999;
+  transform: scale(1.3);
+}
+
+.row-bottom p {
+  color: white;
+  font-size: 16px;
+  line-height: 1.6;
+  background: #aa8593;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: var(--shadow-soft);
+  z-index: 3;
+}
+
+.left-content,
+.right-image,
+.right-content,
+.left-image {
+  position: relative;
+  z-index: 2;
+}
+
+/* MID-SHAPE — w tle, wyśrodkowany */
+.mid-shape {
+  position: absolute;
+  left: 25%; /* środek pierwszej kolumny */
+  right: 25%; /* środek drugiej kolumny */
+  height: 80px; /* regulujesz */
+  background: #c9b0b7;
+  border-radius: 20px;
+
+  top: 50%; /* WYŚRODKOWANIE PIONOWE */
+  transform: translateY(-50%);
+
+  z-index: 1; /* POD TREŚCIĄ */
+}
+
+.fade-out {
+  opacity: 0;
+  transition: opacity 0.4s ease-in-out;
+}
+
+.fade-in {
+  opacity: 1;
+  transition: opacity 0.4s ease-in-out;
+}
+
+/* animujemy tylko treści, nie kontener */
+.recommended-item .left-content,
+.recommended-item .right-content,
+.recommended-item .left-image img,
+.recommended-item .right-image img,
+.recommended-item .row-bottom p {
+  transition: opacity 0.4s ease-in-out;
+}
+
+.fade-out {
+  opacity: 0 !important;
+}
+
+.fade-in {
+  opacity: 1 !important;
+}
+
+/* ===========================================
+   DESKTOP — WYŚWIETLAJ TYLKO 1 PRODUKT
+   =========================================== */
+@media (min-width: 1024px) {
+  /* OBOJE ZNIKAJĄ, ZOSTAJE TYLKO PIERWSZY */
+  .recommended-item {
+    display: none;
+    max-width: 900px;
+  }
+
+  .recommended-item:first-child {
+    display: flex; /* lub block — w zależności co działa lepiej */
+  }
+
+  /* DODATKOWO — WERSJA PC MOŻE BYĆ SZERSZA I ŁADNIEJSZA */
+  .recommended-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  #recommended.fullscreen {
+    min-height: auto !important;
+    height: auto !important;
+  }
+  #recommended {
+    margin: 30px 0;
+  }
+
+  .row-top {
+    margin: 75px;
+  }
+  .right-image {
+    margin-left: 75px !important;
+  }
+
+  .right-image img {
+    transform: scale(1.5);
+  }
+}

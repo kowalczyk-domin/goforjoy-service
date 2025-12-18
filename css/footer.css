@@ -1,0 +1,18 @@
+footer {
+  display: flex;
+  flex-direction: column; /* p nad linkiem */
+  align-items: center; /* centrowanie poziome */
+  gap: 6px;
+
+  padding: 24px 40px;
+  background: #fff;
+  font-size: 16px;
+  color: var(--text-medium);
+
+  position: relative; /* pod fixed/absolute elementy */
+  text-align: center;
+}
+
+footer p {
+  margin: 0;
+}

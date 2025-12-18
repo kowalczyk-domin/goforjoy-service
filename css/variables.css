@@ -1,0 +1,16 @@
+:root {
+  --beige: #d8bea6;
+  --blue-gray: #b7c4c8;
+  --light-rose: #e7c9c2;
+  --purple: #7f5a74;
+  --deep-purple: #47346a;
+
+  --text-dark: #212121;
+  --text-medium: #4b4b4b;
+
+  --radius-soft: 20px;
+  --radius-large: 35px;
+  --shadow-soft: 0 20px 20px rgba(0, 0, 0, 0.4);
+
+  --font-main: "Poppins", sans-serif;
+}
